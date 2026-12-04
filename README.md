@@ -1,26 +1,29 @@
-# 👋 Hi, I'm Arsalan Younis
+# Hi, I'm Arsalan Younis 👋
 
 ### Software Engineering Graduate | Networking Intern | CCNA Learner
 
-I'm a Software Engineering graduate with an interest in Computer Networking, IT Infrastructure, and Web Development.
+I'm a Software Engineering graduate building my career in **Computer Networking and IT Infrastructure**.
 
-Currently, I'm gaining practical experience as a Networking Intern at **FirstStep Communication** while preparing for Cisco CCNA certification and building hands-on networking labs using Cisco Packet Tracer.
+Currently, I'm gaining practical experience as a Networking Intern at **FirstStep Communications** while preparing for the Cisco CCNA certification.
 
-My goal is to develop strong technical skills in Enterprise Networking, Routing & Switching, and Network Security.
+I believe in learning networking through practical configuration, troubleshooting, documentation, and real-world lab scenarios.
+
+My goal is to become a professional Network Engineer with strong knowledge of Enterprise Networking, Routing & Switching, and Network Security.
 
 ---
 
-### 🌐 Networking Skills & Knowledge
+### 🌐 Networking Knowledge
 
 - Networking Fundamentals
-- IP Addressing and Subnetting
+- IPv4 Addressing and Subnetting
 - LAN Configuration
-- Routing and Switching
+- Static IP Addressing
 - DHCP Configuration
-- Router Basic Configuration
+- Default Gateway Concepts
+- Basic Router Configuration
 - Static Routing
-- Network Troubleshooting
-- Cisco Packet Tracer
+- Network Connectivity Testing
+- Basic Network Troubleshooting
 
 ### 💻 Development Skills
 
@@ -36,50 +39,57 @@ My goal is to develop strong technical skills in Enterprise Networking, Routing 
 - Visual Studio Code
 - Microsoft Office
 
+---
+
 ### 📚 Currently Learning
 
-- Cisco CCNA
+- Cisco CCNA (200-301)
 - Network Administration
-- Advanced Routing & Switching
+- Routing & Switching
+- IPv4 Subnetting and Network Design
 - Network Troubleshooting
-- Network Security
-- Enterprise Network Infrastructure
+- VLANs and Inter-VLAN Routing
+- Network Security Fundamentals
 
 ---
 
 ### 🚀 Featured Projects
 
-**1. Cisco Packet Tracer Networking Labs**
+#### 1. Cisco Packet Tracer Networking Labs
 
-My hands-on networking practice covering:
+A practical networking portfolio documenting my CCNA learning journey through configuration, connectivity testing, and troubleshooting.
 
-- Basic PC-to-PC Communication
+Topics covered:
+
+- PC-to-PC Communication
 - Basic LAN Configuration
-- Static IP Addressing and DHCP
-- Subnet Mask Practice
+- Static IP Addressing
+- DHCP Configuration
+- IPv4 Addressing and Subnet Masks
 - Default Gateway Configuration
-- Router Basic Configuration
-- Static Routing and Network Connectivity
+- Basic Router Configuration
+- Static Routing
+- Network Connectivity Troubleshooting
 
-🔗 [Explore My Packet Tracer Labs](https://github.com/Arslan-07/Packet-Tracer-Lab)
+🔗 [**Explore My Packet Tracer Labs**](https://github.com/Arslan-07/Packet-Tracer-Lab)
 
-**2. Web Development Projects**
+#### 2. Web Development Projects
 
-Practical front-end development projects using HTML, CSS, and Bootstrap.
+Front-end development practice using HTML, CSS, and Bootstrap.
 
-🔗 [Explore My Repositories](https://github.com/Arslan-07?tab=repositories)
+🔗 [**Explore My GitHub Repositories**](https://github.com/Arslan-07?tab=repositories)
 
 ---
 
 ### 🎯 Career Interests
 
 - Network Support Engineer
-- Network Administrator
 - NOC Engineer
+- Network Administrator
 - Network Infrastructure Engineer
 - Network Security Engineer
 
-**Long-Term Goal:** To become a skilled Network Engineer specializing in Enterprise Networking and Network Security, and build an international career in IT Infrastructure.
+**Long-Term Goal:** To become a skilled Network Engineer specializing in Enterprise Networking and Network Security, with the aim of building an international career in IT Infrastructure.
 
 ---
 
@@ -87,8 +97,8 @@ Practical front-end development projects using HTML, CSS, and Bootstrap.
 
 - **GitHub:** [Arslan-07](https://github.com/Arslan-07)
 - **LinkedIn:** [Arsalan Younis](https://www.linkedin.com/in/arsalan-younis)
-- **Email:** engr.arsalan.younis@gmail.com
+- **Email:** [engr.arsalan.younis@gmail.com](mailto\:engr.arsalan.younis@gmail.com)
 
 ---
 
-⭐ *Learning every day, building practical skills, and growing in the world of networking.*
+*Learning every day. Building practical skills. Growing into a Network Engineer.*

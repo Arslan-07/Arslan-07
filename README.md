@@ -155,15 +155,20 @@ My approach is to understand the theory first, apply concepts in practical labs,
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arslan-07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arslan-07&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img width="49%" src="./profile/stats.svg" alt="GitHub Statistics" />
+  <img width="49%" src="./profile/top-langs.svg" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Arslan-07&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+  <img width="70%" src="./profile/streak.svg" alt="GitHub Contribution Streak" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Arslan-07&label=PROFILE%20VIEWS&color=0078D4&style=flat-square" alt="Profile Views" />
 </p>
 
 ---

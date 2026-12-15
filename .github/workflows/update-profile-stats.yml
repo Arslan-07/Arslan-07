@@ -21,24 +21,24 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=Arslan-07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github
+          options: username=Arslan-07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&count_private=true
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_STATS_TOKEN }}
 
       - name: Generate Top Languages
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=Arslan-07&layout=compact&theme=tokyonight&hide_border=true
+          options: username=Arslan-07&layout=compact&theme=tokyonight&hide_border=true&count_private=true
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_STATS_TOKEN }}
 
       - name: Generate Contribution Streak
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
           options: user=Arslan-07&theme=tokyonight&hide_border=true&timezone=Asia%2FKarachi
           path: profile/streak.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_STATS_TOKEN }}
 
       - name: Commit updated statistics
         run: |
